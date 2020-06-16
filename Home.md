@@ -3,7 +3,7 @@
 `nmap -A -T5 -p- 10.10.223.208`
 
 **2. Gobuster 2x**
-**Flag 1 On Last Directory**
+**Flag 1 On Last Directory (base64)**
 
 `gobuster dir -w small.txt -u http://10.10.223.208/`
 
