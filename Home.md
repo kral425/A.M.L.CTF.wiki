@@ -25,7 +25,7 @@
 **its base62**
 
 **4.Hidden Dir**
-On page there is a hash its encrypted with gost use online hash cracking website and you got the password
+On page there is a hash its encrypted with gost use md5hashing.net and you got the password
 
 Get jpg file
 
