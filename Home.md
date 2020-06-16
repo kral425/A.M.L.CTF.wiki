@@ -33,7 +33,7 @@ Use steghide to extract text file
 
 we got username and a password (encoded with binary)
 
-login to ssh
+**5.ssh**
 
 login message is suspicious look for cronjobs
 
